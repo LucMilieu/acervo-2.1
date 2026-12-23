@@ -11,8 +11,8 @@ O código do servidor e as ferramentas ficam no repositório `acervo`.
 3. Abra de novo. Colete 5 plantas: uma foto, código na fita, Próxima. Conte quanto tempo levou.
 4. Em 3 delas, toque em Anotar e fale como falaria no campo. Confira o texto.
 5. Colete mais 5, com 2 fotos cada. Veja se o lugar aparece certo no alto da tela.
-6. Em Hoje, toque em Cheguei ao viveiro e numere as 10.
-7. Leia o QR de uma etiqueta na tela de outro celular ou impressa.
+6. Toque em Completar. Para cada planta o app pergunta nome, origem e lugar. Pule o que não souber.
+7. Etiquetas: só se quiser, no atalho Etiquetas do Início.
 8. Tire do modo avião. Em Ajustes, baixe a cópia de segurança.
 
 Anote: onde travou, onde precisou pensar, e se foi mais rápido que o caderno.
